@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notícias — FECAF</title>
+    <meta
+      name="description"
+      content="Portal de notícias, eventos acadêmicos e comunicados oficiais da FECAF."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="noticias">
+    <a href="#conteudo-principal" class="sr-only skip-link">
+      Ir para o conteúdo principal
+    </a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-wordmark">FECAF</a>
+
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="/index.html" class="nav-link">Início</a>
+          <a href="/cursos.html" class="nav-link">Cursos</a>
+          <a href="/noticias.html" class="nav-link is-active" aria-current="page">Notícias</a>
+          <a href="/contato.html" class="nav-link">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="/contato.html?assunto=Processo%20Seletivo%20%2F%20Vestibular"
+            class="btn btn-primary btn-header"
+          >
+            Inscreva-se
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="Abrir menu de navegação"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="mobile-drawer" hidden>
+        <nav class="mobile-nav-list" aria-label="Navegação mobile">
+          <a href="/index.html" class="mobile-nav-link">Início</a>
+          <a href="/cursos.html" class="mobile-nav-link">Cursos</a>
+          <a href="/noticias.html" class="mobile-nav-link is-active" aria-current="page">Notícias</a>
+          <a href="/contato.html" class="mobile-nav-link">Contato</a>
+        </nav>
+        <div class="mobile-drawer-cta">
+          <a
+            href="/contato.html?assunto=Processo%20Seletivo%20%2F%20Vestibular"
+            class="btn btn-primary"
+          >
+            Inscreva-se
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" class="container">
+      <section class="page-header page-header-narrow">
+        <p class="kicker">Comunicação Institucional</p>
+        <h1 class="page-title text-balance">Notícias e Eventos FECAF</h1>
+        <p class="page-lead">
+          Novidades do campus, calendário acadêmico, simpósios e oportunidades
+          de carreira para alunos e vestibulandos.
+        </p>
+      </section>
+
+      <div id="news-lead-container"></div>
+
+      <section class="news-toolbar" aria-label="Filtros de notícias">
+        <div
+          id="news-category-tabs"
+          class="filter-tabs-group"
+          role="group"
+          aria-label="Filtrar notícias por categoria"
+        ></div>
+
+        <div class="news-search-wrap">
+          <label for="news-search" class="sr-only">Buscar notícias</label>
+          <input
+            id="news-search"
+            type="search"
+            class="input-control"
+            placeholder="Buscar nas notícias..."
+          />
+        </div>
+      </section>
+
+      <section aria-label="Lista de notícias">
+        <div id="news-grid" data-testid="news-grid" class="cards-grid-3"></div>
+
+        <div id="news-empty" class="empty-state" hidden>
+          <h2 class="section-title" style="font-size: 1.125rem;">
+            Nenhuma notícia encontrada
+          </h2>
+          <p>
+            Não há publicações para os critérios atuais de categoria e busca.
+          </p>
+          <button id="news-reset-btn" type="button" class="btn btn-primary">
+            Ver todas as notícias
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-grid">
+          <div>
+            <a href="/index.html" class="brand-wordmark">FECAF</a>
+            <p class="footer-desc">
+              Centro Universitário FECAF. Ensino superior voltado à prática
+              profissional, pesquisa aplicada e desenvolvimento regional.
+            </p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Navegação</h2>
+            <ul class="footer-nav">
+              <li><a href="/index.html">Página Inicial</a></li>
+              <li><a href="/cursos.html">Listagem de Cursos</a></li>
+              <li><a href="/noticias.html">Notícias e Eventos</a></li>
+              <li><a href="/contato.html">Formulário de Contato</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Campus Taboão da Serra</h2>
+            <address class="footer-address">
+              <span>Av. Vida Nova, 166 — Jardim Maria Rosa</span>
+              <span>Taboão da Serra, SP · CEP 06764-045</span>
+              <span class="tabular-nums" style="font-weight: 500; color: var(--text-primary);">
+                (11) 4210-4950 · atendimento@fecaf.edu.br
+              </span>
+            </address>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 FECAF — Todos os direitos reservados.</p>
+          <p>Portal Front-End Institucional · Nota Máxima MEC</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- News Reader Modal -->
+    <div id="news-modal" class="modal-backdrop" hidden>
+      <article
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="news-modal-title"
+      >
+        <div class="modal-header">
+          <div>
+            <p id="news-modal-meta" class="card-meta tabular-nums"></p>
+            <h2 id="news-modal-title" class="section-title text-balance" style="margin-top: 0.5rem;"></h2>
+            <p id="news-modal-author" class="card-meta" style="margin-top: 0.5rem;"></p>
+          </div>
+          <button
+            type="button"
+            class="modal-close-btn"
+            data-close-modal
+            aria-label="Fechar matéria"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <figure id="news-modal-figure" class="article-figure" hidden>
+            <div class="article-figure-box">
+              <img id="news-modal-img" class="media-img" src="" alt="" referrerpolicy="no-referrer" />
+            </div>
+            <figcaption id="news-modal-caption" class="article-figcaption"></figcaption>
+          </figure>
+          <div id="news-modal-prose" class="article-prose"></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-close-modal>
+            Voltar para Notícias
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

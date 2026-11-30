@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cursos — FECAF</title>
+    <meta
+      name="description"
+      content="Listagem completa de cursos de graduação presencial, semipresencial e EAD da FECAF."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="cursos">
+    <a href="#conteudo-principal" class="sr-only skip-link">
+      Ir para o conteúdo principal
+    </a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-wordmark">FECAF</a>
+
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="/index.html" class="nav-link">Início</a>
+          <a href="/cursos.html" class="nav-link is-active" aria-current="page">Cursos</a>
+          <a href="/noticias.html" class="nav-link">Notícias</a>
+          <a href="/contato.html" class="nav-link">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="/contato.html?assunto=Processo%20Seletivo%20%2F%20Vestibular"
+            class="btn btn-primary btn-header"
+          >
+            Inscreva-se
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="Abrir menu de navegação"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="mobile-drawer" hidden>
+        <nav class="mobile-nav-list" aria-label="Navegação mobile">
+          <a href="/index.html" class="mobile-nav-link">Início</a>
+          <a href="/cursos.html" class="mobile-nav-link is-active" aria-current="page">Cursos</a>
+          <a href="/noticias.html" class="mobile-nav-link">Notícias</a>
+          <a href="/contato.html" class="mobile-nav-link">Contato</a>
+        </nav>
+        <div class="mobile-drawer-cta">
+          <a
+            href="/contato.html?assunto=Processo%20Seletivo%20%2F%20Vestibular"
+            class="btn btn-primary"
+          >
+            Inscreva-se
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" class="container">
+      <section class="page-header page-header-narrow">
+        <p class="kicker">Catálogo Acadêmico</p>
+        <h1 class="page-title text-balance">Cursos de Graduação FECAF</h1>
+        <p class="page-lead">
+          Explore nossas graduações por área de conhecimento ou modalidade de
+          ensino e consulte grade curricular, duração e áreas de atuação.
+        </p>
+      </section>
+
+      <section class="filter-panel" aria-label="Filtros de cursos">
+        <div class="filter-inputs-grid">
+          <div>
+            <label for="course-search" class="field-label">
+              Buscar curso por nome ou tema
+            </label>
+            <input
+              id="course-search"
+              type="search"
+              class="input-control"
+              placeholder="Ex.: Análise de Sistemas, Direito, Psicologia..."
+            />
+          </div>
+
+          <div>
+            <label for="course-modality" class="field-label">Modalidade</label>
+            <select id="course-modality" class="input-control">
+              <option value="Todas">Todas as modalidades</option>
+              <option value="Presencial">Presencial</option>
+              <option value="Semipresencial">Semipresencial</option>
+              <option value="EAD">EAD</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-tabs-row">
+          <div
+            id="course-area-tabs"
+            class="filter-tabs-group"
+            role="group"
+            aria-label="Filtrar cursos por área"
+          ></div>
+          <p id="courses-count" class="results-count tabular-nums"></p>
+        </div>
+      </section>
+
+      <section aria-label="Resultados de cursos">
+        <div id="courses-grid" data-testid="courses-grid" class="cards-grid-3"></div>
+
+        <div id="courses-empty" class="empty-state" hidden>
+          <h2 class="section-title" style="font-size: 1.125rem;">
+            Nenhum curso corresponde aos filtros selecionados
+          </h2>
+          <p>
+            Tente buscar por outro termo ou remova os filtros de área e
+            modalidade para visualizar todo o catálogo.
+          </p>
+          <button id="courses-clear-btn" type="button" class="btn btn-primary">
+            Limpar filtros
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-grid">
+          <div>
+            <a href="/index.html" class="brand-wordmark">FECAF</a>
+            <p class="footer-desc">
+              Centro Universitário FECAF. Ensino superior voltado à prática
+              profissional, pesquisa aplicada e desenvolvimento regional.
+            </p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Navegação</h2>
+            <ul class="footer-nav">
+              <li><a href="/index.html">Página Inicial</a></li>
+              <li><a href="/cursos.html">Listagem de Cursos</a></li>
+              <li><a href="/noticias.html">Notícias e Eventos</a></li>
+              <li><a href="/contato.html">Formulário de Contato</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Campus Taboão da Serra</h2>
+            <address class="footer-address">
+              <span>Av. Vida Nova, 166 — Jardim Maria Rosa</span>
+              <span>Taboão da Serra, SP · CEP 06764-045</span>
+              <span class="tabular-nums" style="font-weight: 500; color: var(--text-primary);">
+                (11) 4210-4950 · atendimento@fecaf.edu.br
+              </span>
+            </address>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 FECAF — Todos os direitos reservados.</p>
+          <p>Portal Front-End Institucional · Nota Máxima MEC</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Course Details Modal -->
+    <div id="course-modal" class="modal-backdrop" hidden>
+      <div
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="course-modal-title"
+      >
+        <div class="modal-header">
+          <div>
+            <p id="course-modal-meta" class="card-meta"></p>
+            <h2 id="course-modal-title" class="section-title text-balance" style="margin-top: 0.375rem;"></h2>
+          </div>
+          <button
+            type="button"
+            class="modal-close-btn"
+            data-close-modal
+            aria-label="Fechar detalhes do curso"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <p id="course-modal-summary" style="color: var(--text-secondary); line-height: 1.65;"></p>
+
+          <dl class="modal-dl-grid">
+            <div>
+              <dt>Duração</dt>
+              <dd id="course-modal-duration" class="tabular-nums"></dd>
+            </div>
+            <div>
+              <dt>Mensalidade estimada</dt>
+              <dd id="course-modal-price" class="tabular-nums"></dd>
+            </div>
+            <div>
+              <dt>Coordenação</dt>
+              <dd id="course-modal-coordinator"></dd>
+            </div>
+          </dl>
+
+          <div class="modal-lists-grid">
+            <div>
+              <h3>Principais disciplinas</h3>
+              <ul id="course-modal-curriculum"></ul>
+            </div>
+            <div>
+              <h3>Áreas de atuação</h3>
+              <ul id="course-modal-careers"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-close-modal>
+            Fechar
+          </button>
+          <a id="course-modal-interest" href="/contato.html" class="btn btn-primary">
+            Tenho interesse neste curso
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

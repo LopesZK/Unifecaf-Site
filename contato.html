@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato — FECAF</title>
+    <meta
+      name="description"
+      content="Formulário de contato, atendimento acadêmico e localização do campus da FECAF."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="contato">
+    <a href="#conteudo-principal" class="sr-only skip-link">
+      Ir para o conteúdo principal
+    </a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-wordmark">FECAF</a>
+
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="/index.html" class="nav-link">Início</a>
+          <a href="/cursos.html" class="nav-link">Cursos</a>
+          <a href="/noticias.html" class="nav-link">Notícias</a>
+          <a href="/contato.html" class="nav-link is-active" aria-current="page">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="/contato.html?assunto=Processo%20Seletivo%20%2F%20Vestibular"
+            class="btn btn-primary btn-header"
+          >
+            Inscreva-se
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="Abrir menu de navegação"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="mobile-drawer" hidden>
+        <nav class="mobile-nav-list" aria-label="Navegação mobile">
+          <a href="/index.html" class="mobile-nav-link">Início</a>
+          <a href="/cursos.html" class="mobile-nav-link">Cursos</a>
+          <a href="/noticias.html" class="mobile-nav-link">Notícias</a>
+          <a href="/contato.html" class="mobile-nav-link is-active" aria-current="page">Contato</a>
+        </nav>
+        <div class="mobile-drawer-cta">
+          <a
+            href="/contato.html?assunto=Processo%20Seletivo%20%2F%20Vestibular"
+            class="btn btn-primary"
+          >
+            Inscreva-se
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" class="container">
+      <section class="page-header page-header-narrow">
+        <p class="kicker">Atendimento ao Candidato e Aluno</p>
+        <h1 class="page-title text-balance">Fale com a FECAF</h1>
+        <p class="page-lead">
+          Envie dúvidas sobre vestibular, bolsas, transferência ou agende uma
+          visita ao nosso campus em Taboão da Serra.
+        </p>
+      </section>
+
+      <div class="contact-layout">
+        <aside class="contact-sidebar">
+          <div class="card card-flush">
+            <div class="card-media">
+              <img
+                src="/src/assets/images/fecaf_library_study_1796035791251.jpg"
+                alt="Biblioteca e espaços de atendimento estudantil no campus da FECAF"
+                class="media-img"
+                referrerpolicy="no-referrer"
+                data-fallback
+              />
+            </div>
+
+            <div class="card-body">
+              <h2 class="card-title" style="margin-top: 0;">Central de Atendimento</h2>
+              <p class="card-excerpt" style="margin-bottom: 1rem;">
+                Secretaria Acadêmica e Relacionamento com o Estudante.
+              </p>
+
+              <dl class="info-dl">
+                <div>
+                  <dt>Endereço</dt>
+                  <dd>Av. Vida Nova, 166 — Jardim Maria Rosa, Taboão da Serra — SP</dd>
+                </div>
+                <div>
+                  <dt>Horário de funcionamento</dt>
+                  <dd class="tabular-nums">
+                    Segunda a sexta-feira, das 08h às 21h · Sábados, das 09h às 13h
+                  </dd>
+                </div>
+                <div>
+                  <dt>Telefone e E-mail</dt>
+                  <dd class="tabular-nums">(11) 4210-4950 · atendimento@fecaf.edu.br</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <div id="contact-history-card" class="card" hidden>
+            <div class="history-header">
+              <h2 style="font-size: 0.875rem; font-weight: 600;">
+                Solicitações registradas neste navegador
+              </h2>
+              <button
+                id="contact-clear-history"
+                type="button"
+                class="btn-link"
+                style="font-size: 0.75rem; color: var(--text-muted);"
+                aria-label="Limpar histórico de solicitações"
+              >
+                Limpar
+              </button>
+            </div>
+            <ul id="contact-history-list" class="history-list"></ul>
+          </div>
+        </aside>
+
+        <section class="card" aria-label="Formulário de contato">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div>
+              <h2 class="section-title" style="font-size: 1.25rem;">
+                Formulário de Contato
+              </h2>
+              <p class="card-meta" style="margin-top: 0.25rem;">
+                Preencha os campos obrigatórios abaixo para iniciar seu atendimento.
+              </p>
+            </div>
+
+            <div>
+              <label for="contact-name" class="field-label">Nome completo</label>
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                required
+                placeholder="Ex.: Mariana Oliveira"
+                aria-describedby="error-name"
+                class="input-control"
+              />
+              <p id="error-name" role="alert" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-grid-2">
+              <div>
+                <label for="contact-email" class="field-label">E-mail</label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  required
+                  placeholder="nome@exemplo.com.br"
+                  aria-describedby="error-email"
+                  class="input-control"
+                />
+                <p id="error-email" role="alert" class="field-error" hidden></p>
+              </div>
+
+              <div>
+                <label for="contact-phone" class="field-label">
+                  Telefone / WhatsApp
+                </label>
+                <input
+                  id="contact-phone"
+                  name="phone"
+                  type="tel"
+                  required
+                  placeholder="(11) 99999-9999"
+                  aria-describedby="error-phone"
+                  class="input-control tabular-nums"
+                />
+                <p id="error-phone" role="alert" class="field-error" hidden></p>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div>
+                <label for="contact-subject" class="field-label">Assunto</label>
+                <select
+                  id="contact-subject"
+                  name="subject"
+                  aria-describedby="error-subject"
+                  class="input-control"
+                >
+                  <option value="Processo Seletivo / Vestibular">Processo Seletivo / Vestibular</option>
+                  <option value="Informações sobre Cursos">Informações sobre Cursos</option>
+                  <option value="Bolsas e Financiamentos">Bolsas e Financiamentos</option>
+                  <option value="Transferência Externa">Transferência Externa</option>
+                  <option value="Atendimento Acadêmico / Secretaria">Atendimento Acadêmico / Secretaria</option>
+                </select>
+                <p id="error-subject" role="alert" class="field-error" hidden></p>
+              </div>
+
+              <div>
+                <label for="contact-course" class="field-label">
+                  Curso de interesse (opcional)
+                </label>
+                <select id="contact-course" name="courseId" class="input-control">
+                  <option value="">Ainda estou decidindo</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="contact-message" class="field-label">Mensagem</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Conte como podemos ajudar com sua matrícula, curso ou atendimento..."
+                aria-describedby="error-message"
+                class="input-control"
+              ></textarea>
+              <p id="error-message" role="alert" class="field-error" hidden></p>
+            </div>
+
+            <div>
+              <label class="checkbox-row">
+                <input
+                  id="contact-privacy"
+                  type="checkbox"
+                  aria-describedby="error-privacy"
+                />
+                <span>
+                  Autorizo o contato da equipe acadêmica da FECAF por e-mail ou
+                  WhatsApp para responder a esta solicitação.
+                </span>
+              </label>
+              <p id="error-privacy" role="alert" class="field-error" hidden></p>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn-primary">
+                Enviar solicitação
+              </button>
+            </div>
+          </form>
+
+          <div id="contact-confirmation" data-testid="contact-confirmation" hidden>
+            <div class="confirm-header">
+              <svg class="confirm-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+              <div>
+                <h2 class="section-title" style="font-size: 1.5rem;">
+                  Mensagem registrada com sucesso
+                </h2>
+                <p class="card-excerpt" style="margin-top: 0.375rem;">
+                  Recebemos sua solicitação de atendimento. Nossa equipe
+                  retornará para o e-mail ou telefone informado em até 1 dia útil.
+                </p>
+              </div>
+            </div>
+
+            <dl class="confirm-dl">
+              <div class="confirm-row">
+                <dt>Protocolo de atendimento</dt>
+                <dd id="confirm-protocol" class="tabular-nums" style="color: var(--accent-deep);"></dd>
+              </div>
+              <div class="confirm-row">
+                <dt>Solicitante</dt>
+                <dd id="confirm-name"></dd>
+              </div>
+              <div class="confirm-row">
+                <dt>Assunto</dt>
+                <dd id="confirm-subject"></dd>
+              </div>
+              <div class="confirm-row">
+                <dt>Curso de interesse</dt>
+                <dd id="confirm-course"></dd>
+              </div>
+            </dl>
+
+            <button id="contact-new-btn" type="button" class="btn btn-primary">
+              Enviar nova mensagem
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-grid">
+          <div>
+            <a href="/index.html" class="brand-wordmark">FECAF</a>
+            <p class="footer-desc">
+              Centro Universitário FECAF. Ensino superior voltado à prática
+              profissional, pesquisa aplicada e desenvolvimento regional.
+            </p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Navegação</h2>
+            <ul class="footer-nav">
+              <li><a href="/index.html">Página Inicial</a></li>
+              <li><a href="/cursos.html">Listagem de Cursos</a></li>
+              <li><a href="/noticias.html">Notícias e Eventos</a></li>
+              <li><a href="/contato.html">Formulário de Contato</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Campus Taboão da Serra</h2>
+            <address class="footer-address">
+              <span>Av. Vida Nova, 166 — Jardim Maria Rosa</span>
+              <span>Taboão da Serra, SP · CEP 06764-045</span>
+              <span class="tabular-nums" style="font-weight: 500; color: var(--text-primary);">
+                (11) 4210-4950 · atendimento@fecaf.edu.br
+              </span>
+            </address>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 FECAF — Todos os direitos reservados.</p>
+          <p>Portal Front-End Institucional · Nota Máxima MEC</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

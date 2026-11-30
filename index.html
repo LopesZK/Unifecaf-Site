@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FECAF — Portal Institucional</title>
+    <meta
+      name="description"
+      content="Sistema web front-end da FECAF com página inicial informativa, listagem de cursos, portal de notícias e formulário de contato."
+    />
+    <meta property="og:title" content="FECAF — Portal Institucional" />
+    <meta
+      property="og:description"
+      content="Sistema web front-end da FECAF com página inicial informativa, listagem de cursos, portal de notícias e formulário de contato."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="inicio">
+    <a href="#conteudo-principal" class="sr-only skip-link">
+      Ir para o conteúdo principal
+    </a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-wordmark">FECAF</a>
+
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="/index.html" class="nav-link is-active" aria-current="page">Início</a>
+          <a href="/cursos.html" class="nav-link">Cursos</a>
+          <a href="/noticias.html" class="nav-link">Notícias</a>
+          <a href="/contato.html" class="nav-link">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="/contato.html?assunto=Processo%20Seletivo%20%2F%20Vestibular"
+            class="btn btn-primary btn-header"
+          >
+            Inscreva-se
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="Abrir menu de navegação"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="mobile-drawer" hidden>
+        <nav class="mobile-nav-list" aria-label="Navegação mobile">
+          <a href="/index.html" class="mobile-nav-link is-active" aria-current="page">Início</a>
+          <a href="/cursos.html" class="mobile-nav-link">Cursos</a>
+          <a href="/noticias.html" class="mobile-nav-link">Notícias</a>
+          <a href="/contato.html" class="mobile-nav-link">Contato</a>
+        </nav>
+        <div class="mobile-drawer-cta">
+          <a
+            href="/contato.html?assunto=Processo%20Seletivo%20%2F%20Vestibular"
+            class="btn btn-primary"
+          >
+            Inscreva-se
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <!-- Hero Section -->
+      <section class="container hero-section">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">
+              Centro Universitário FECAF · Taboão da Serra e Digital
+            </p>
+            <h1 class="hero-title text-balance">
+              Formação prática para transformar sua carreira
+            </h1>
+            <p class="hero-text">
+              Cursos de graduação reconhecidos com nota máxima pelo MEC,
+              projetos integrados ao mercado de trabalho e acompanhamento real
+              desde o primeiro semestre.
+            </p>
+            <div class="hero-actions">
+              <a href="/cursos.html" class="btn btn-primary">
+                Explorar cursos
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a
+                href="/contato.html?assunto=Atendimento%20Acad%C3%AAmico%20%2F%20Secretaria"
+                class="btn-link"
+              >
+                Falar com a Secretaria
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-media-col">
+            <div class="hero-media">
+              <img
+                src="/src/assets/images/hero_fecaf_campus_1796035789444.jpg"
+                alt="Campus principal da FECAF com estudantes circulando na área externa em frente ao prédio acadêmico"
+                class="media-img"
+                referrerpolicy="no-referrer"
+                data-fallback
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Institutional Metrics Strip -->
+        <div class="metrics-strip">
+          <div class="metric-cell">
+            <p class="metric-value tabular-nums">Nota 5</p>
+            <p class="metric-label">Conceito Institucional MEC</p>
+            <p class="metric-context">Avaliação máxima em ensino e infraestrutura</p>
+          </div>
+          <div class="metric-cell">
+            <p class="metric-value tabular-nums">35+</p>
+            <p class="metric-label">Cursos Reconhecidos</p>
+            <p class="metric-context">Graduação presencial, semipresencial e digital</p>
+          </div>
+          <div class="metric-cell">
+            <p class="metric-value tabular-nums">92%</p>
+            <p class="metric-label">Empregabilidade</p>
+            <p class="metric-context">Egressos atuando na área em até 6 meses</p>
+          </div>
+          <div class="metric-cell">
+            <p class="metric-value tabular-nums">180+</p>
+            <p class="metric-label">Empresas Parceiras</p>
+            <p class="metric-context">Programas de estágio, projetos e contratação</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Academic Pillars Band -->
+      <section class="band-surface">
+        <div class="container pillars-grid">
+          <div class="pillars-media-col">
+            <div class="pillars-media">
+              <img
+                src="/src/assets/images/fecaf_tech_lab_1796035789910.jpg"
+                alt="Estudantes trabalhando em equipe no laboratório de computação da FECAF"
+                class="media-img"
+                referrerpolicy="no-referrer"
+                data-fallback
+              />
+            </div>
+            <p class="media-caption">
+              Laboratórios de inovação e projetos aplicados no campus Taboão da Serra.
+            </p>
+          </div>
+
+          <div class="pillars-copy-col">
+            <h2 class="section-title text-balance">
+              Como a FECAF prepara você para os desafios da profissão
+            </h2>
+            <p class="section-subtitle">
+              Nossa estrutura acadêmica combina teoria fundamentada, projetos
+              reais e flexibilidade para quem estuda e trabalha.
+            </p>
+
+            <div class="pillar-list">
+              <div class="pillar-item">
+                <span class="pillar-index tabular-nums">01.</span>
+                <div>
+                  <h3 class="pillar-title">Metodologia Prática e Projetos Reais</h3>
+                  <p class="pillar-desc">
+                    Desde o primeiro semestre, os estudantes resolvem desafios
+                    reais de empresas parceiras em laboratórios
+                    interdisciplinares, construindo portfólio prático antes da
+                    formatura.
+                  </p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-index tabular-nums">02.</span>
+                <div>
+                  <h3 class="pillar-title">Conexão Direta com o Mercado</h3>
+                  <p class="pillar-desc">
+                    O Núcleo de Empregabilidade da FECAF acompanha currículos,
+                    promove feiras de recrutamento no campus e conecta alunos
+                    diretamente a vagas de estágio e trainee.
+                  </p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-index tabular-nums">03.</span>
+                <div>
+                  <h3 class="pillar-title">Campus Moderno e Flexibilidade Digital</h3>
+                  <p class="pillar-desc">
+                    Salas colaborativas, laboratórios de computação e
+                    clínicas-escola em Taboão da Serra integrados a um ambiente
+                    virtual completo para estudos no seu ritmo.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Courses Preview -->
+      <section class="container section-block">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title">Cursos em destaque</h2>
+            <p class="section-subtitle">
+              Conheça algumas das graduações mais procuradas nas modalidades
+              presencial e digital.
+            </p>
+          </div>
+          <a href="/cursos.html" class="btn-link">
+            Ver todos os cursos →
+          </a>
+        </div>
+
+        <div id="home-featured-courses" class="cards-grid-3"></div>
+      </section>
+
+      <!-- Latest News Preview -->
+      <section class="container">
+        <div class="news-preview-box">
+          <div class="news-preview-header">
+            <div>
+              <h2 class="section-title">Últimas notícias da instituição</h2>
+              <p class="section-subtitle">
+                Acompanhe eventos acadêmicos, feiras de carreira e comunicados oficiais.
+              </p>
+            </div>
+            <a href="/noticias.html" class="btn-link">
+              Ir para Notícias →
+            </a>
+          </div>
+
+          <div id="home-latest-news" class="cards-grid-2"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-grid">
+          <div>
+            <a href="/index.html" class="brand-wordmark">FECAF</a>
+            <p class="footer-desc">
+              Centro Universitário FECAF. Ensino superior voltado à prática
+              profissional, pesquisa aplicada e desenvolvimento regional.
+            </p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Navegação</h2>
+            <ul class="footer-nav">
+              <li><a href="/index.html">Página Inicial</a></li>
+              <li><a href="/cursos.html">Listagem de Cursos</a></li>
+              <li><a href="/noticias.html">Notícias e Eventos</a></li>
+              <li><a href="/contato.html">Formulário de Contato</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Campus Taboão da Serra</h2>
+            <address class="footer-address">
+              <span>Av. Vida Nova, 166 — Jardim Maria Rosa</span>
+              <span>Taboão da Serra, SP · CEP 06764-045</span>
+              <span class="tabular-nums" style="font-weight: 500; color: var(--text-primary);">
+                (11) 4210-4950 · atendimento@fecaf.edu.br
+              </span>
+            </address>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 FECAF — Todos os direitos reservados.</p>
+          <p>Portal Front-End Institucional · Nota Máxima MEC</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Course Details Modal -->
+    <div id="course-modal" class="modal-backdrop" hidden>
+      <div
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="course-modal-title"
+      >
+        <div class="modal-header">
+          <div>
+            <p id="course-modal-meta" class="card-meta"></p>
+            <h2 id="course-modal-title" class="section-title text-balance" style="margin-top: 0.375rem;"></h2>
+          </div>
+          <button
+            type="button"
+            class="modal-close-btn"
+            data-close-modal
+            aria-label="Fechar detalhes do curso"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <p id="course-modal-summary" style="color: var(--text-secondary); line-height: 1.65;"></p>
+
+          <dl class="modal-dl-grid">
+            <div>
+              <dt>Duração</dt>
+              <dd id="course-modal-duration" class="tabular-nums"></dd>
+            </div>
+            <div>
+              <dt>Mensalidade estimada</dt>
+              <dd id="course-modal-price" class="tabular-nums"></dd>
+            </div>
+            <div>
+              <dt>Coordenação</dt>
+              <dd id="course-modal-coordinator"></dd>
+            </div>
+          </dl>
+
+          <div class="modal-lists-grid">
+            <div>
+              <h3>Principais disciplinas</h3>
+              <ul id="course-modal-curriculum"></ul>
+            </div>
+            <div>
+              <h3>Áreas de atuação</h3>
+              <ul id="course-modal-careers"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-close-modal>
+            Fechar
+          </button>
+          <a id="course-modal-interest" href="/contato.html" class="btn btn-primary">
+            Tenho interesse neste curso
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- News Reader Modal -->
+    <div id="news-modal" class="modal-backdrop" hidden>
+      <article
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="news-modal-title"
+      >
+        <div class="modal-header">
+          <div>
+            <p id="news-modal-meta" class="card-meta tabular-nums"></p>
+            <h2 id="news-modal-title" class="section-title text-balance" style="margin-top: 0.5rem;"></h2>
+            <p id="news-modal-author" class="card-meta" style="margin-top: 0.5rem;"></p>
+          </div>
+          <button
+            type="button"
+            class="modal-close-btn"
+            data-close-modal
+            aria-label="Fechar matéria"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <figure id="news-modal-figure" class="article-figure" hidden>
+            <div class="article-figure-box">
+              <img id="news-modal-img" class="media-img" src="" alt="" referrerpolicy="no-referrer" />
+            </div>
+            <figcaption id="news-modal-caption" class="article-figcaption"></figcaption>
+          </figure>
+          <div id="news-modal-prose" class="article-prose"></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-close-modal>
+            Voltar
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

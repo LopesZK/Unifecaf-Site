@@ -1,0 +1,6 @@
+{
+  "name": "FECAF — Portal Institucional",
+  "description": "Sistema web front-end da FECAF com página inicial informativa, listagem de cursos, portal de notícias e formulário de contato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
